@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+    
+</head>
+<body>
+    <div class="card">
+        <h2 class="nombre">
+            Oyeee.. 💌
+        </h2>
+        <h4 class="pregunta">
+            Te gustaria ser mi San Valentin? 
+        </h4>
+        <div class="respuesta">
+            <button class="Si" ><a href="https://fernandogl9.github.io/vamoo/" class="sii">Si💗</a></button>
+            <button class="No">No</button>
+        </div>
+    </div>
+    <script>
+        const boton = document.querySelector(".No");
+        const contenedor = document.querySelector(".respuesta");
+
+        function moverBoton() {
+            const contRect = contenedor.getBoundingClientRect();
+            const btnRect = boton.getBoundingClientRect();
+
+            const maxX = contRect.width - btnRect.width;
+            const maxY = contRect.height - btnRect.height;
+
+            const x = Math.random() * maxX;
+            const y = Math.random() * maxY;
+
+            boton.style.left = x + "px";
+            boton.style.top = y + "px";
+        }
+
+        boton.addEventListener("click", moverBoton);
+
+    </script>
+ 
+</body>
+</html>
